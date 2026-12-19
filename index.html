@@ -213,7 +213,7 @@
       max-width: 100%; max-height: 75vh; object-fit: contain; transition: transform 0.4s ease; cursor: zoom-in;
     }
     .modal-img img:hover { transform: scale(1.18); }
-    
+
     .modal-details { flex: 1; padding: 35px; display: flex; flex-direction: column; justify-content: space-between; }
     .close-btn { position: absolute; top: 15px; right: 20px; font-size: 28px; color: #fff; cursor: pointer; z-index: 10; }
 
@@ -271,8 +271,6 @@
   </header>
 
   <!-- Filter Bar -->
-<!-- Filter Bar -->
-<!-- Filter Bar -->
   <div class="filter-container">
     <button class="filter-btn active" onclick="filterGallery('all', event)">All Works</button>
     <button class="filter-btn" onclick="filterGallery('wildlife', event)">Wildlife</button>
@@ -283,8 +281,8 @@
   </div>
 
   <main id="gallery" class="gallery-container">
-    
-    <div class="art-card hero float-vertical" onclick="openModal('images/IMG_7846.jpeg', 'Silent Observer', 'Mixed Media • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'A powerful close-up focusing on the intense gaze.')">
+
+    <div class="art-card hero float-vertical" data-category="wildlife available" onclick="openModal('images/IMG_7846.jpeg', 'Silent Observer', 'Mixed Media • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'A powerful close-up focusing on the intense gaze.')">
       <div class="img-wrapper"><img src="images/IMG_7846.jpeg" alt="Silent Observer"></div>
       <div class="art-info">
         <div>
@@ -294,8 +292,8 @@
         <span class="badge badge-available">Available</span>
       </div>
     </div>
-    
-    <div class="art-card hero" onclick="openModal('images/IMG_7836.jpeg', 'Forest Crown', 'Colored Pencil • 2025', '10 x 10 inches', 'Available', 'Inquire for Price', 'An intricate wildlife study emphasizing the vivid crown feathers and alert, curious gaze of a songbird.')">
+
+    <div class="art-card hero" data-category="wildlife available" onclick="openModal('images/IMG_7836.jpeg', 'Forest Crown', 'Colored Pencil • 2025', '10 x 10 inches', 'Available', 'Inquire for Price', 'An intricate wildlife study emphasizing the vivid crown feathers and alert, curious gaze of a songbird.')">
       <div class="img-wrapper"><img src="images/IMG_7836.jpeg" alt="Forest Crown"></div>
       <div class="art-info">
         <div>
@@ -305,8 +303,8 @@
         <span class="badge badge-available">Available</span>
       </div>
     </div>
-    
-    <div class="art-card " onclick="openModal('images/IMG_7832.jpeg', 'Pure Joy', 'Acrylic & Pencil • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'A warm, soulful portrait catching the loyal spirit, gentle warmth, and golden light of a cherished companion.')">
+
+    <div class="art-card" data-category="wildlife available" onclick="openModal('images/IMG_7832.jpeg', 'Pure Joy', 'Acrylic & Pencil • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'A warm, soulful portrait catching the loyal spirit, gentle warmth, and golden light of a cherished companion.')">
       <div class="img-wrapper"><img src="images/IMG_7832.jpeg" alt="Pure Joy"></div>
       <div class="art-info">
         <div>
@@ -316,8 +314,8 @@
         <span class="badge badge-available">Available</span>
       </div>
     </div>
-    
-    <div class="art-card float-pulse" onclick="openModal('images/IMG_7838.jpeg', 'Currents of Grace', 'Mixed Media • 2025', '14 x 14 inches', 'Available', 'Inquire for Price', 'Sunlit waters illuminate the weightless majesty of a sea turtle gliding effortlessly across a coral reef.')">
+
+    <div class="art-card float-pulse" data-category="wildlife available" onclick="openModal('images/IMG_7838.jpeg', 'Currents of Grace', 'Mixed Media • 2025', '14 x 14 inches', 'Available', 'Inquire for Price', 'Sunlit waters illuminate the weightless majesty of a sea turtle gliding effortlessly across a coral reef.')">
       <div class="img-wrapper"><img src="images/IMG_7838.jpeg" alt="Currents of Grace"></div>
       <div class="art-info">
         <div>
@@ -327,8 +325,8 @@
         <span class="badge badge-available">Available</span>
       </div>
     </div>
-    
-    <div class="art-card " onclick="openModal('images/IMG_7840.jpeg', 'Whispers in Light', 'Colored Pencil • 2025', '12 x 12 inches', 'Sold', 'Private Collection', 'Delicate line work and luminous highlights illuminate the soft fur and quiet elegance of a feline portrait.')">
+
+    <div class="art-card" data-category="wildlife sold" onclick="openModal('images/IMG_7840.jpeg', 'Whispers in Light', 'Colored Pencil • 2025', '12 x 12 inches', 'Sold', 'Private Collection', 'Delicate line work and luminous highlights illuminate the soft fur and quiet elegance of a feline portrait.')">
       <div class="img-wrapper"><img src="images/IMG_7840.jpeg" alt="Whispers in Light"></div>
       <div class="art-info">
         <div>
@@ -338,8 +336,8 @@
         <span class="badge badge-sold">Sold</span>
       </div>
     </div>
-    
-    <div class="art-card " onclick="openModal('images/IMG_7834.jpeg', 'Scarlet & Azure', 'Mixed Media • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'A vibrant songbird nestled amidst rich crimson blossoms, showcasing a harmony of bold color and living detail.')">
+
+    <div class="art-card" data-category="wildlife available" onclick="openModal('images/IMG_7834.jpeg', 'Scarlet & Azure', 'Mixed Media • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'A vibrant songbird nestled amidst rich crimson blossoms, showcasing a harmony of bold color and living detail.')">
       <div class="img-wrapper"><img src="images/IMG_7834.jpeg" alt="Scarlet & Azure"></div>
       <div class="art-info">
         <div>
@@ -349,8 +347,8 @@
         <span class="badge badge-available">Available</span>
       </div>
     </div>
-    
-    <div class="art-card spotlight float-horizontal" onclick="openModal('images/IMG_7835.jpeg', 'Symphony of Flight', 'Mixed Media • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'Vibrant hues and dynamic detail capture the unrestrained energy.')">
+
+    <div class="art-card spotlight float-horizontal" data-category="wildlife available" onclick="openModal('images/IMG_7835.jpeg', 'Symphony of Flight', 'Mixed Media • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'Vibrant hues and dynamic detail capture the unrestrained energy.')">
       <div class="img-wrapper"><img src="images/IMG_7835.jpeg" alt="Symphony of Flight"></div>
       <div class="art-info">
         <div>
@@ -360,8 +358,8 @@
         <span class="badge badge-available">Available</span>
       </div>
     </div>
-    
-    <div class="art-card " onclick="openModal('images/IMG_7837.jpeg', 'Celestial Vision', 'Mixed Media • 2025', '12 x 12 inches', 'Sold', 'Private Collection', 'A surreal fusion of cosmic wonder and perception, reflecting galaxies and orbital light within a single eye.')">
+
+    <div class="art-card" data-category="sold" onclick="openModal('images/IMG_7837.jpeg', 'Celestial Vision', 'Mixed Media • 2025', '12 x 12 inches', 'Sold', 'Private Collection', 'A surreal fusion of cosmic wonder and perception, reflecting galaxies and orbital light within a single eye.')">
       <div class="img-wrapper"><img src="images/IMG_7837.jpeg" alt="Celestial Vision"></div>
       <div class="art-info">
         <div>
@@ -371,8 +369,8 @@
         <span class="badge badge-sold">Sold</span>
       </div>
     </div>
-    
-    <div class="art-card " onclick="openModal('images/IMG_7841.jpeg', 'Serenade in White', 'Oil & Acrylic • 2025', '12 x 16 inches', 'Available', 'Inquire for Price', 'A celebration of fluid movement and tranquility, capturing the elegant contours of a swan resting on quiet waters.')">
+
+    <div class="art-card" data-category="wildlife available" onclick="openModal('images/IMG_7841.jpeg', 'Serenade in White', 'Oil & Acrylic • 2025', '12 x 16 inches', 'Available', 'Inquire for Price', 'A celebration of fluid movement and tranquility, capturing the elegant contours of a swan resting on quiet waters.')">
       <div class="img-wrapper"><img src="images/IMG_7841.jpeg" alt="Serenade in White"></div>
       <div class="art-info">
         <div>
@@ -382,8 +380,8 @@
         <span class="badge badge-available">Available</span>
       </div>
     </div>
-    
-    <div class="art-card " onclick="openModal('images/IMG_7842.jpeg', 'Gaze of the High Peak', 'Mixed Media • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'An intimate study highlighting the soft textures and piercing emerald eyes of the elusive snow leopard.')">
+
+    <div class="art-card" data-category="wildlife available" onclick="openModal('images/IMG_7842.jpeg', 'Gaze of the High Peak', 'Mixed Media • 2025', '12 x 12 inches', 'Available', 'Inquire for Price', 'An intimate study highlighting the soft textures and piercing emerald eyes of the elusive snow leopard.')">
       <div class="img-wrapper"><img src="images/IMG_7842.jpeg" alt="Gaze of the High Peak"></div>
       <div class="art-info">
         <div>
@@ -393,8 +391,8 @@
         <span class="badge badge-available">Available</span>
       </div>
     </div>
-    
-    <div class="art-card " onclick="openModal('images/IMG_7843.jpeg', 'Playful Monarch', 'Colored Pencil • 2025', '12 x 12 inches', 'Sold', 'Private Collection', 'A striking wildlife portrait balancing the fierce grace and spirited expression of the leopard against a dark canvas.')">
+
+    <div class="art-card" data-category="wildlife sold" onclick="openModal('images/IMG_7843.jpeg', 'Playful Monarch', 'Colored Pencil • 2025', '12 x 12 inches', 'Sold', 'Private Collection', 'A striking wildlife portrait balancing the fierce grace and spirited expression of the leopard against a dark canvas.')">
       <div class="img-wrapper"><img src="images/IMG_7843.jpeg" alt="Playful Monarch"></div>
       <div class="art-info">
         <div>
@@ -404,8 +402,8 @@
         <span class="badge badge-sold">Sold</span>
       </div>
     </div>
-    
-    <div class="art-card " onclick="openModal('images/IMG_7844.jpeg', 'Roots of Solitude', 'Mixed Media • 2025', '10 x 14 inches', 'Available', 'Inquire for Price', 'An exploration of organic textures and subterranean light, capturing the quiet strength of nature\'s hidden architecture.')">
+
+    <div class="art-card" data-category="nature available" onclick="openModal('images/IMG_7844.jpeg', 'Roots of Solitude', 'Mixed Media • 2025', '10 x 14 inches', 'Available', 'Inquire for Price', 'An exploration of organic textures and subterranean light, capturing the quiet strength of nature\'s hidden architecture.')">
       <div class="img-wrapper"><img src="images/IMG_7844.jpeg" alt="Roots of Solitude"></div>
       <div class="art-info">
         <div>
@@ -416,7 +414,7 @@
       </div>
     </div>
 
-<div class="art-card" data-category="portrait sold" onclick="openModal('images/20260427_111846.jpg', 'Family Harmony', 'Acrylic Triptych • 2026', 'Custom Size', 'Available', 'Inquire for Price', 'An expressive multi-panel portrait capturing warmth, connection, and vibrant contrast.')">
+    <div class="art-card" data-category="portrait available" onclick="openModal('images/20260427_111846.jpg', 'Family Harmony', 'Acrylic Triptych • 2026', 'Custom Size', 'Available', 'Inquire for Price', 'An expressive multi-panel portrait capturing warmth, connection, and vibrant contrast.')">
       <div class="img-wrapper"><img src="images/20260427_111846.jpg" alt="Family Harmony"></div>
       <div class="art-info">
         <div>
@@ -603,7 +601,7 @@
       </div>
     </div>
 
-    <div class="art-card" data-category="portrait sold" onclick="openModal('images/Screenshot_20260722_152111_Gallery.jpg', 'Sovereign Heritage', 'Portrait Study • 2026', 'Custom Size', 'Available', 'Inquire for Price', 'A detailed historical portrait celebrating regal attire and expression.')">
+    <div class="art-card" data-category="portrait available" onclick="openModal('images/Screenshot_20260722_152111_Gallery.jpg', 'Sovereign Heritage', 'Portrait Study • 2026', 'Custom Size', 'Available', 'Inquire for Price', 'A detailed historical portrait celebrating regal attire and expression.')">
       <div class="img-wrapper"><img src="images/Screenshot_20260722_152111_Gallery.jpg" alt="Sovereign Heritage"></div>
       <div class="art-info">
         <div>
@@ -612,8 +610,8 @@
         </div>
         <span class="badge badge-available">Available</span>
       </div>
-    </div>    
-    
+    </div>
+
   </main>
 
   <section id="about" class="about-section">
@@ -669,7 +667,7 @@
       <span class="close-btn" onclick="closeInquiryModalDirect()">&times;</span>
       <h2 style="margin-top: 0; font-weight: 300;">Artwork Inquiry</h2>
       <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: -10px; margin-bottom: 25px;">Provide your information below to request price details or acquisition terms.</p>
-      
+
       <form id="inquiryForm" onsubmit="handleInquirySubmit(event)">
         <div class="form-group">
           <label for="inqArtwork">Artwork Title</label>
@@ -707,7 +705,7 @@
       <span class="close-btn" onclick="closeCommissionModalDirect()">&times;</span>
       <h2 style="margin-top: 0; font-weight: 300;">Request Custom Artwork</h2>
       <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: -10px; margin-bottom: 25px;">Share details about your custom request below to receive size and pricing options.</p>
-      
+
       <form id="commissionForm" onsubmit="handleCommissionSubmit(event)">
         <div class="form-group">
           <label for="commName">Your Full Name</label>
@@ -776,7 +774,7 @@
   <script>
     let activeArtworkTitle = "";
 
-/* Filter Gallery Logic */
+    /* Filter Gallery Logic */
     function filterGallery(category, evt) {
       document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
       if (evt && evt.target) evt.target.classList.add('active');
@@ -815,7 +813,7 @@
       document.getElementById('modalSize').innerText = 'Dimensions: ' + size;
       document.getElementById('modalDesc').innerText = '"' + description + '"';
       document.getElementById('modalStatus').innerHTML = '<strong>Status:</strong> ' + status + ' (' + price + ')';
-      
+
       const inquireBtn = document.getElementById('modalInquire');
       if (status === 'Sold') {
         inquireBtn.style.display = 'none';
@@ -849,7 +847,7 @@
 
     function handleInquirySubmit(e) {
       e.preventDefault();
-      
+
       const artwork = document.getElementById('inqArtwork').value;
       const name = document.getElementById('inqName').value;
       const email = document.getElementById('inqEmail').value;
@@ -866,7 +864,7 @@
       );
 
       window.location.href = `mailto:anjuojha4884@gmail.com?subject=${subject}&body=${body}`;
-      
+
       closeInquiryModalDirect();
       closeModalDirect();
     }
@@ -886,7 +884,7 @@
 
     function handleCommissionSubmit(e) {
       e.preventDefault();
-      
+
       const name = document.getElementById('commName').value;
       const email = document.getElementById('commEmail').value;
       const type = document.getElementById('commType').value;
@@ -903,7 +901,7 @@
       );
 
       window.location.href = `mailto:anjuojha4884@gmail.com?subject=${subject}&body=${body}`;
-      
+
       closeCommissionModalDirect();
     }
   </script>
